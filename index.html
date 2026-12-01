@@ -4,9 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Leave Count — Download APK</title>
+  <link rel="icon" type="image/png" href="icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
     * {
       box-sizing: border-box;
@@ -45,13 +46,18 @@
       width: 36px;
       height: 36px;
       border-radius: 10px;
-      background: linear-gradient(135deg, #0ea5e9, #2563eb);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 14px;
-      font-weight: 800;
-      box-shadow: 0 0 18px rgba(14, 165, 233, 0.35);
+      overflow: hidden;
+      background: #07152e;
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      box-shadow: 0 0 18px rgba(14, 165, 233, 0.3);
+      flex-shrink: 0;
+    }
+
+    .brand-badge img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
     }
 
     .nav-btn {
@@ -78,19 +84,21 @@
     }
 
     .app-logo {
-      width: 84px;
-      height: 84px;
+      width: 88px;
+      height: 88px;
       margin: 0 auto 22px;
       border-radius: 22px;
+      overflow: hidden;
       background: #07152e;
-      border: 1px solid rgba(56, 189, 248, 0.3);
-      box-shadow: 0 14px 35px rgba(2, 132, 199, 0.25);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 28px;
-      font-weight: 800;
-      color: #38bdf8;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      box-shadow: 0 14px 35px rgba(2, 132, 199, 0.28);
+    }
+
+    .app-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
     }
 
     h1 {
@@ -164,7 +172,7 @@
       color: #e2e8f0;
     }
 
-    /* Terminal / Summary Preview Box */
+    /* Terminal Box with Auto Typing & Erasing */
     .preview-card {
       margin-top: 28px;
       background: #0b1426;
@@ -172,6 +180,7 @@
       border-radius: 14px;
       overflow: hidden;
       text-align: left;
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.35);
     }
 
     .preview-header {
@@ -202,85 +211,45 @@
     .d-green { background: #22c55e; }
 
     .preview-body {
-      padding: 16px;
-      font-family: 'JetBrains Mono', monospace;
+      padding: 18px 16px;
+      min-height: 155px;
+      font-family: 'JetBrains Mono', 'Hind Siliguri', monospace;
       font-size: 13px;
       color: #e2e8f0;
-      line-height: 1.7;
+      line-height: 1.75;
+    }
+
+    .cmd-line {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      color: #f8fafc;
+      font-weight: 500;
+      min-height: 22px;
     }
 
     .prompt {
       color: #38bdf8;
+      font-weight: 700;
     }
 
-    .guide {
-      margin-top: 24px;
-      text-align: left;
-      background: #0b1426;
-      border: 1px solid rgba(148, 163, 184, 0.14);
-      border-radius: 14px;
-      padding: 16px;
-      font-size: 13.5px;
-      color: #cbd5e1;
-      line-height: 1.7;
+    .status-line {
+      margin-top: 8px;
+      color: #94a3b8;
+      font-size: 12.5px;
+      min-height: 22px;
     }
 
-    .guide h3 {
-      font-size: 15px;
-      margin-bottom: 8px;
-      color: #ffffff;
+    .cursor {
+      display: inline-block;
+      width: 8px;
+      height: 15px;
+      background: #38bdf8;
+      vertical-align: middle;
+      margin-left: 2px;
+      border-radius: 1px;
+      animation: blinkCursor 0.8s steps(1, end) infinite;
     }
-  </style>
-</head>
-<body>
-  <header class="navbar">
-    <a class="brand" href="#">
-      <span class="brand-badge">LC</span>
-      <span>Leave Count</span>
-    </a>
-    <a class="nav-btn" href="https://github.com/rm-rakib/LeaveOt/releases/tag/v1.0" target="_blank" rel="noopener noreferrer">ডাউনলোড</a>
-  </header>
 
-  <main class="container">
-    <div class="app-logo">LC</div>
-
-    <h1>ছুটি ও ওভারটাইম হিসাব, সহজ ও নির্ভুল</h1>
-    <p class="subtitle">অফিস বা কাজের ছুটি এবং ওভারটাইমের হিসাব রাখুন সহজেই। ঝামেলাহীন ট্র্যাকিং ও ক্লাউড ব্যাকআপ হাতের মুঠোয়।</p>
-
-    <a class="btn-primary" href="https://github.com/rm-rakib/LeaveOt/releases/tag/v1.0" target="_blank" rel="noopener noreferrer">
-      ↓ APK ডাউনলোড করুন
-    </a>
-
-    <a class="btn-secondary" href="#how-it-works">কীভাবে কাজ করে</a>
-
-    <div class="meta-info">
-      <span>ভার্সন <strong>1.0</strong></span>
-      <span>•</span>
-      <span>Android <strong>7.0+</strong></span>
-      <span>•</span>
-      <span>হোস্টেড অন <strong>Vercel</strong></span>
-    </div>
-
-    <div class="preview-card">
-      <div class="preview-header">
-        <div class="dots">
-          <span class="d-red"></span>
-          <span class="d-yellow"></span>
-          <span class="d-green"></span>
-        </div>
-        <span>leavecount — status</span>
-      </div>
-      <div class="preview-body">
-        <div><span class="prompt">$</span> leavecount --track</div>
-        <div style="color: #94a3b8; margin-top: 4px;">✓ Leave balance synced • Overtime calculated</div>
-      </div>
-    </div>
-
-    <section id="how-it-works" class="guide">
-      <h3>কীভাবে ডাউনলোড ও ইনস্টল করবেন</h3>
-      <p>১. <strong>APK ডাউনলোড করুন</strong> বাটনে ক্লিক করে রিলিজ পেজ থেকে APK ফাইল নামান।</p>
-      <p>২. ডাউনলোড শেষ হলে ফাইলে ট্যাপ করে প্রয়োজনে <strong>Install unknown apps</strong> অনুমতি দিয়ে ইনস্টল করুন।</p>
-    </section>
-  </main>
-</body>
-</html>
+    @keyframes blinkCursor {
+      0
